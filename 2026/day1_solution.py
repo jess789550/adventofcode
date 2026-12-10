@@ -49,3 +49,15 @@ for i in first_three:
     product_first_three *= int(i)
 
 print(f"The answer to part 2 is: {product_first_three}")
+
+###########
+# More efficient solutions from Reddit
+###########
+"""
+# Uses collections counter https://www.geeksforgeeks.org/python/counters-in-python-set-1/
+https://github.com/edrumm/advent-of-code-2026
+
+# Another method
+https://github.com/ExploitSage/Advent-of-Code
+"""
+
