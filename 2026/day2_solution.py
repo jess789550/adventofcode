@@ -57,3 +57,14 @@ for waypoint in other_waypoints:
 
 # Print the maximum distance
 print(f'Maximum distance: {count}')
+
+###
+
+# Reddit
+"""
+This solution used modulo % to work out the number of moves and sorted the instructions
+https://github.com/ExploitSage/Advent-of-Code/blob/master/2026/Day.02-Fulminating.Farmland/combined.py
+
+This solution used collections.Counter to count the number of occurances of each instruction
+https://github.com/edrumm/advent-of-code-2026/blob/master/day2/day2_pt2.py
+"""
