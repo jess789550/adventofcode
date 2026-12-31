@@ -30,11 +30,11 @@ https://www.reddit.com/r/adventofcode/
 | 8 | 1 | Hard |
 | 8 | 2 | Hard |
 | 9 | 1 | Hard |
-| 9 | 2 | Hard |
+| 9 | 2 | Impossible |
 | 10 | 1 | Hard |
-| 10 | 2 | Hard |
+| 10 | 2 | Impossible |
 | 11 | 1 | Hard |
-| 11 | 2 | Hard |
+| 11 | 2 | Impossible |
 | 12 | 1 | Hard |
 | 12 | 2 | Hard |
 
@@ -59,9 +59,9 @@ https://www.reddit.com/r/adventofcode/
 | 8 | 2 | Hard |
 | 9 | 1 | Impossible |
 | 9 | 2 | Impossible |
-| 10 | 1 |  |
-| 10 | 2 |  |
-| 11 | 1 |  |
-| 11 | 2 |  |
+| 10 | 1 | Medium |
+| 10 | 2 | Impossible |
+| 11 | 1 | Easy |
+| 11 | 2 | Hard |
 | 12 | 1 |  |
 | 12 | 2 |  |
